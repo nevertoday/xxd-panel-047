@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 047｜Isometric Impasto Scene: rebuilds the photo's subject as a finely detailed isometric 3D miniature with clear volume and a firm footing, standing on, sinking into or crossing a block of thick impasto paint that becomes water, ground, a road, grass, a shoreline or a strip of light along the isometric axes — palette-knife marks, raised paint and relief-like clouds and water around a crisp model, as if a real model stood in wet oil paint on paper. Bright, clean colours from the photo, wide warm-white space, and a short title with tiny notes following the axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-047 or asks for isometric miniatures on impasto paint, axonometric diorama painting or 3D model meets oil paint from a photo.",
-  "short_description": "等距厚涂景：让照片主体变成精致轴测微缩模型，稳稳立在一块厚涂油彩色域里",
+  "short_description": "凸起颜料岛·等轴测透视·地标微缩模型：让照片主体变成精致轴测微缩模型，稳稳立在一块厚涂油彩色域里",
   "zh-CN": {
-    "name": "等距厚涂景",
+    "name": "凸起颜料岛·等轴测透视·地标微缩模型",
+    "old_name": "等距厚涂景",
+    "open": "见过把实景缩成小模型，插进还没干的油彩里的画法吗？厚厚的刮刀颜料铺在底下，精致的小景就立在上面。",
+    "points": [
+      {
+        "title": "白喷泉领着眼睛走",
+        "text": "泰姬陵那张，细小的白喷泉排成一串嵌在窄水池里，两排细柏树也顺着池边往里收。你的眼睛先落进亮绿的池面，顺着斜线滑上去，正好就停在白圆顶上。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "远处的楼还没手指高",
+        "text": "车窗伸手那张，那只手从车窗框里伸出来，悬在马路上方。手还留着近景的大尺寸，远处的楼比一根手指还矮。大小这么一反差，那排楼就像伸手就能捏起来。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "写提示词的时候，哪里画细、哪里画粗得有取舍：主体按等轴测画细，周围托底的色块用粗刮刀厚涂，四周再空出大片暖白纸。上面细、下面粗，这么一对照，主体才能从纸上立起来。",
+    "trick_prompt": "等轴测立体微缩景观，主体细节精致，坐落在斜向刮刀厚涂油彩块上，颜料边缘厚实带投影；提取原图明亮配色，四周留大面积暖白纸面。",
+    "when": "拍到带建筑、倒影或者前景遮挡的旅行照时用：一座塔、一处海边阳台、一只伸向阳光的手。",
     "tagline": "让照片主体变成一件精致的轴测微缩模型，站进一块有生命的厚涂色域。",
     "look": "主体被做成等距轴测的立体微缩实体，体积和结构清楚，稳稳落在一块厚涂颜料形成的色域上。这块色域按照片内容变成水面、地面、道路、草地、岸线或光带，沿轴测方向延伸；主体在里面落地、嵌入或穿过，带着倒影、波纹或投影。模型本身精致利落，周围的云、水和地面则是刮刀痕、厚颜料堆积和浮雕般的油彩厚度，像真模型立在还没干的油画颜料上。颜色从照片里取最明亮鲜活的几种，配大量干净暖白；短标题和小注释顺着轴测方向排列。",
     "traits": ["等距微缩", "厚涂", "真实接触", "暖白纸", "明亮色彩"],
