@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 047｜Isometric Impasto Scene: rebuilds the photo's subject as a finely detailed isometric 3D miniature with clear volume and a firm footing, standing on, sinking into or crossing a block of thick impasto paint that becomes water, ground, a road, grass, a shoreline or a strip of light along the isometric axes — palette-knife marks, raised paint and relief-like clouds and water around a crisp model, as if a real model stood in wet oil paint on paper. Bright, clean colours from the photo, wide warm-white space, and a short title with tiny notes following the axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-047 or asks for isometric miniatures on impasto paint, axonometric diorama painting or 3D model meets oil paint from a photo.",
+  "skill_description": "XXD Panel 047｜Raised Paint Island · Isometric Projection · Landmark Model: rebuilds the photo's subject as a finely detailed isometric 3D miniature with clear volume and a firm footing, standing on, sinking into or crossing a block of thick impasto paint that becomes water, ground, a road, grass, a shoreline or a strip of light along the isometric axes — palette-knife marks, raised paint and relief-like clouds and water around a crisp model, as if a real model stood in wet oil paint on paper. Bright, clean colours from the photo, wide warm-white space, and a short title with tiny notes following the axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-047 or asks for isometric miniatures on impasto paint, axonometric diorama painting or 3D model meets oil paint from a photo. Formerly Isometric Impasto Scene.",
   "short_description": "凸起颜料岛·等轴测透视·地标微缩模型：让照片主体变成精致轴测微缩模型，稳稳立在一块厚涂油彩色域里",
   "zh-CN": {
     "name": "凸起颜料岛·等轴测透视·地标微缩模型",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Isometric Impasto Scene",
+    "name": "Raised Paint Island · Isometric Projection · Landmark Model",
+    "old_name": "Isometric Impasto Scene",
+    "open": "Ever seen a real place shrunk into a tiny model and pressed into oil paint that hasn't dried yet? Thick palette-knife impasto is spread underneath, and the crisp little scene stands right on top.",
+    "points": [
+      {
+        "title": "White fountains lead your eye",
+        "text": "In the Taj Mahal image, tiny white fountains form a row inside the narrow pool, and two rows of slim cypress trees run back towards the building along both sides. Your eye drops into the bright blue-green water first. From there, it follows the diagonal line straight up and stops right on the white dome.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "Buildings shorter than a finger",
+        "text": "In the car window image, a hand reaches out of the window frame and hovers above the road. The hand keeps its close-up size, while the buildings in the distance are shorter than a single finger. That contrast in scale makes the whole row of buildings look small enough to pick up between two fingers.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "When you write the prompt, decide where to keep fine detail and where to go chunky. Render the main subject in crisp detail using isometric projection, paint the colour block around and beneath it in rough palette-knife impasto, and leave plenty of warm white paper around the edges. That contrast between fine detail on top and thick paint below is what lifts the subject off the page.",
+    "trick_prompt": "3D miniature landscape in isometric projection, finely detailed main subject sitting on a diagonal block of palette-knife impasto oil paint with thick raised edges and cast shadows; bright colours drawn from the original photo, surrounded by large areas of warm white paper.",
+    "when": "Use this on travel photos with architecture, reflections, or something in the foreground blocking the view: a tower, a seaside balcony, or a hand reaching into the sunlight.",
     "tagline": "Turns your photo's subject into a refined isometric miniature standing inside a field of living impasto paint.",
     "look": "The subject becomes an isometric 3D miniature with clear volume and structure, set firmly on a block of thick impasto paint. That block becomes water, ground, a road, grass, a shoreline or a strip of light depending on the photo, stretching along the isometric axes; the model stands on it, sinks into it or crosses it, with reflections, ripples or cast shadows. The model itself is crisp and finely made, while the clouds, water and ground around it carry palette-knife marks, built-up paint and relief-like thickness, as if a real model stood in oil paint that has not yet dried. Colours are the photo's brightest, liveliest ones with plenty of clean warm white; a short title and tiny notes follow the isometric direction.",
     "traits": ["Isometric miniature", "Impasto", "Real contact", "Warm white paper", "Bright colour"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "アイソメトリック厚塗り風景",
-    "tagline": "写真の主役を精巧な等角ミニチュアにして、生きた厚塗りの色域の中に立たせます。",
+    "name": "盛り上がる絵具の島・アイソメトリック・名所のミニチュア",
+    "old_name": "アイソメトリック厚塗り風景",
+    "open": "本物の景色をミニチュアにして、まだ乾いていない油絵具に差し込んだような絵を見たことはありますか。下にはパレットナイフの厚塗り絵具が敷かれ、その上に精巧な小さな景色が立っています。",
+    "points": [
+      {
+        "title": "白い噴水が視線を導く",
+        "text": "タージ・マハルの1枚では、小さな白い噴水が1列に並んで細い池に収まっています。池の縁の2列の細いイトスギも、池に沿って奥へ続いています。まず明るい青緑の水面に視線が落ち、斜めの線に沿ってすっと滑っていくと、ちょうど白いドームで止まります。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "指1本より低い奥のビル",
+        "text": "車の窓から手を伸ばした1枚では、その手が窓枠から伸びて、道路の上に浮かんでいます。手は手前にある大きなサイズのままなのに、奥のビルは指1本より低くなっています。このサイズ差のおかげで、並んだビルは手を伸ばせばつまめそうに見えます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "プロンプトを書くときは、細かく描く場所とざっくり塗る場所を作り分けます。主役はアイソメトリックで精巧に描き、下で支える色面はパレットナイフの厚塗りでざっくり仕上げて、まわりに温かみのある白い紙を大きく残します。上が細かく、下が大まか。この対比があるからこそ、主役が紙の上から立ち上がります。",
+    "trick_prompt": "アイソメトリックの立体ミニチュア景観、被写体は細部まで精巧に描写し、斜め方向にパレットナイフの厚塗りで仕上げた油彩の塊の上に配置。絵具の縁は厚く盛り上がり、影を落とす。元写真から明るい配色を抽出し、まわりに温かみのある白い紙面を広く残す。",
+    "when": "建物や映り込みが写っていたり、手前の物が奥を隠していたりする旅写真に。塔や海辺のバルコニー、日差しへ伸びる手のような1枚に合います。",
+    "tagline": "写真の主役を精巧なアイソメトリックのミニチュアにして、息づく厚塗りの色面に立たせます。",
     "look": "主役は量感と構造のはっきりした等角投影の立体ミニチュアになり、厚塗りの絵の具でできた色域の上にしっかり置かれます。色域は写真の内容に合わせて水面、地面、道、草地、岸辺、光の帯になり、等角の方向に伸びていきます。模型はその上に立ち、沈み込み、横切り、映り込み、波紋、影を伴います。模型そのものは精巧でくっきりしている一方、まわりの雲、水、地面にはペインティングナイフの跡、盛り上がった絵の具、浮き彫りのような厚みがあり、本物の模型がまだ乾いていない油絵の具の中に立っているように見えます。色は写真でいちばん明るく生き生きした色に、たっぷりの清潔な温かい白。短いタイトルと小さな注記は等角の方向に沿って並びます。",
-    "traits": ["等角ミニチュア", "厚塗り", "実際の接地", "温かい白の紙", "明るい色"],
+    "traits": ["アイソメトリックのミニチュア", "厚塗り", "リアルな接地感", "温かみのある白い紙", "明るい配色"],
     "good": [
       "構造がはっきりして等角の模型にできる主役：家、路面電車、灯台、帆船",
       "主役が水、道、草地と関わる場面：桟橋、田舎道、草の斜面に建つ小屋",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "아이소메트릭 임파스토 풍경",
-    "tagline": "사진의 주인공을 정교한 아이소메트릭 미니어처로 만들어 살아 있는 임파스토 색면 안에 세웁니다.",
+    "name": "두툼한 물감 섬 · 아이소메트릭 투영 · 미니어처 모형",
+    "old_name": "아이소메트릭 임파스토 풍경",
+    "open": "실제 풍경을 작은 모형으로 줄여 아직 마르지 않은 유화 물감에 꽂아 둔 그림, 보신 적 있나요? 밑에는 팔레트 나이프 임파스토로 물감이 두툼하게 깔리고, 그 위에 정교한 작은 풍경이 올라와 있어요.",
+    "points": [
+      {
+        "title": "시선을 이끄는 하얀 분수",
+        "text": "타지마할 그림이에요. 좁은 연못 안에 자잘한 하얀 분수가 한 줄로 콕콕 박혀 있고, 양쪽 물가의 가느다란 사이프러스 나무 두 줄도 연못가를 따라 안쪽으로 이어져요. 시선이 먼저 밝은 청록빛 수면에 닿았다가, 사선을 따라 미끄러지듯 올라가 흰 돔에서 딱 멈춰요.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "손가락보다 낮은 먼 건물",
+        "text": "차창 밖으로 손을 뻗은 그림이에요. 창틀에서 뻗어 나온 손이 도로 위에 떠 있는데, 가까이서 본 큰 크기를 그대로 살렸어요. 반대로 저 멀리 늘어선 건물들은 손가락 하나보다도 낮아요. 크기가 이렇게 확 대비되니, 손만 뻗으면 저 건물들을 콕 집어 올릴 것 같죠.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "프롬프트를 쓸 때는 어디를 세밀하게 그리고 어디를 거칠게 남길지 골라야 해요. 주 피사체는 아이소메트릭 투영으로 꼼꼼하게 그리고, 밑을 받치는 색면은 거친 팔레트 나이프 임파스토로 두껍게 얹은 뒤, 주변에는 웜 화이트 종이 여백을 넓게 비워 두는 거예요. 위쪽은 섬세하고 아래쪽은 거칠어야, 그 대비 덕분에 주 피사체가 종이 위에서 솟아오른 듯 보여요.",
+    "trick_prompt": "아이소메트릭 투영 입체 미니어처 풍경, 디테일이 정교한 주 피사체가 사선 방향의 팔레트 나이프 임파스토 유화 물감 덩어리 위에 자리함, 두툼한 물감 가장자리와 드리워진 그림자; 원본 사진에서 추출한 밝은 배색, 주변에 넓은 웜 화이트 종이 여백.",
+    "when": "건물이나 물에 비친 모습, 화면 앞을 가리는 요소가 담긴 여행 사진에 써 보세요. 탑 하나, 바닷가 발코니, 햇살 쪽으로 뻗은 손 같은 사진이요.",
+    "tagline": "사진 속 주 피사체를 정교한 아이소메트릭 미니어처 모형으로 바꿔 생동감 있는 임파스토 색면 위에 세웁니다.",
     "look": "주인공은 부피와 구조가 분명한 아이소메트릭 입체 미니어처가 되어 두꺼운 임파스토 물감으로 된 색면 위에 단단히 놓입니다. 이 색면은 사진 내용에 따라 수면, 땅, 도로, 풀밭, 물가, 빛의 띠가 되어 아이소메트릭 방향으로 뻗어 나가고, 모형은 그 위에 서거나 잠기거나 가로지르며 반영, 물결, 그림자를 남깁니다. 모형 자체는 정교하고 또렷한 반면 주변의 구름, 물, 땅에는 나이프 자국, 쌓인 물감, 부조 같은 두께가 있어 진짜 모형이 아직 마르지 않은 유화 물감 속에 서 있는 것처럼 보입니다. 색은 사진에서 가장 밝고 생기 있는 색에 깨끗하고 따뜻한 흰색을 넉넉히 두고, 짧은 제목과 작은 메모는 아이소메트릭 방향을 따라 놓입니다.",
-    "traits": ["아이소메트릭 미니어처", "임파스토", "실제 접지", "따뜻한 흰 종이", "밝은 색"],
+    "traits": ["아이소메트릭 미니어처", "임파스토", "사실적인 접지감", "웜 화이트 종이", "밝은 색감"],
     "good": [
       "구조가 분명해 아이소메트릭 모형으로 만들기 좋은 주인공: 집, 전차, 등대, 돛단배",
       "주인공이 물, 길, 풀밭과 만나는 장면: 선착장, 시골길, 풀 언덕 위 오두막",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مشهد متساوي القياس بطلاء سميك",
-    "tagline": "يحوّل موضوع صورتك إلى مجسّم إيزومتري مصغّر دقيق يقف داخل حقل حي من الطلاء الكثيف.",
+    "name": "جزيرة طلاء بارزة · إسقاط متساوي القياس · مجسم معالم مصغر",
+    "old_name": "مشهد متساوي القياس بطلاء سميك",
+    "open": "هل رأيت رسماً يصغّر مشهداً حقيقياً إلى مجسم صغير ويغرسه في ألوان زيتية لم تجف بعد؟ طبقة طلاء سميكة ممدودة بسكين الألوان تشكّل القاعدة، ويقف فوقها المشهد الدقيق.",
+    "points": [
+      {
+        "title": "النوافير البيضاء تقود العين",
+        "text": "في لوحة تاج محل، تصطف نوافير بيضاء صغيرة في سلسلة واحدة منغرسة داخل البركة الضيقة، ويمتد صفّان من أشجار السرو الرفيعة على جانبيها باتجاه المبنى. تقع عينك أولاً على سطح البركة الأخضر المزرق الزاهي، ثم تنزلق مع الخط المائل صعوداً حتى تتوقف تماماً عند القبة البيضاء.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "المباني البعيدة أقصر من إصبع",
+        "text": "في لوحة اليد الممتدة من نافذة السيارة، تخرج اليد من إطار النافذة معلّقة فوق الطريق. وتحافظ على حجمها الكبير كما في اللقطة القريبة، بينما تبدو المباني البعيدة أقصر من إصبع واحد. هذا التباين في الحجم يجعل صف المباني يبدو وكأنك تستطيع مدّ يدك والتقاطه بين إصبعيك.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "عند كتابة الموجّه، اختر بوضوح أين تضع التفاصيل الدقيقة وأين تترك الملمس خشناً: ارسم الموضوع الرئيسي بتفاصيل دقيقة وبإسقاط متساوي القياس، وشكّل القاعدة اللونية التي تحيط به وتسنده بتلوين سميك بسكين الألوان وبملمس خشن، مع ترك مساحة واسعة من الورق الأبيض الدافئ على جميع الجوانب. هذا التقابل بين دقة الأعلى وخشونة الأسفل هو ما يجعل الموضوع يبرز ويرتفع عن سطح الورق.",
+    "trick_prompt": "مشهد مصغّر ثلاثي الأبعاد بإسقاط متساوي القياس، موضوع رئيسي بتفاصيل دقيقة، يستقر فوق كتلة طلاء زيتي مائلة، تلوين سميك بسكين الألوان، وحواف طلاء بارزة مع ظل ساقط؛ استخلاص الألوان الساطعة من الصورة الأصلية، وترك مساحة واسعة من الورق الأبيض الدافئ على جميع الجوانب.",
+    "when": "عندما تلتقط صورة سفر فيها مبنى أو انعكاس أو عنصر يحجب جزءاً من المقدمة: برج، أو شرفة مطلة على البحر، أو يد تمتد نحو ضوء الشمس.",
+    "tagline": "يحوّل موضوع صورتك إلى مجسم مصغر دقيق بإسقاط متساوي القياس، يقف داخل مساحة لونية حية من الطلاء السميك.",
     "look": "يصبح الموضوع مجسماً مصغّراً ثلاثي الأبعاد بإسقاط إيزومتري، واضح الحجم والبنية، مستقراً بثبات على كتلة من الطلاء الكثيف. تتحول هذه الكتلة بحسب الصورة إلى ماء أو أرض أو طريق أو عشب أو خط شاطئ أو شريط ضوء، ممتدة على المحاور الإيزومترية، فيقف المجسم عليها أو يغوص فيها أو يعبرها مع انعكاسات أو تموجات أو ظلال. المجسم نفسه دقيق وحاد، بينما تحمل السحب والماء والأرض حوله آثار سكين الرسم وتراكم الطلاء وسماكة تشبه النحت البارز، كأن نموذجاً حقيقياً يقف في طلاء زيتي لم يجف بعد. الألوان هي أكثر ألوان الصورة إشراقاً وحيوية مع أبيض دافئ نظيف وفير، ويتبع عنوان قصير وملاحظات صغيرة الاتجاه الإيزومتري.",
-    "traits": ["مجسم إيزومتري مصغّر", "طلاء كثيف", "تلامس حقيقي", "ورق أبيض دافئ", "ألوان مشرقة"],
+    "traits": ["مجسم مصغر بإسقاط متساوي القياس", "تلوين سميك", "تلامس واقعي", "ورق أبيض دافئ", "ألوان ساطعة"],
     "good": [
       "موضوعات واضحة البنية تصلح نموذجاً إيزومترياً: بيت، ترام، منارة، مركب شراعي",
       "مشاهد يلتقي فيها الموضوع بالماء أو الطريق أو العشب: رصيف بحري، طريق ريفي، كوخ على منحدر عشبي",

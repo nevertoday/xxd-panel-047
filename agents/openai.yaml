@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-047"
   short_description: "凸起颜料岛·等轴测透视·地标微缩模型：让照片主体变成精致轴测微缩模型，稳稳立在一块厚涂油彩色域里"
-  default_prompt: "Use $xxd-panel-047 to turn my photo into Isometric Impasto Scene artwork."
+  default_prompt: "Use $xxd-panel-047 to turn my photo into Raised Paint Island artwork."
 
 policy:
   allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 047｜Isometric Impasto Scene
+# XXD Panel 047｜Raised Paint Island · Isometric Projection · Landmark Model
 
 **Turns your photo's subject into a refined isometric miniature standing inside a field of living impasto paint.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Ever seen a real place shrunk into a tiny model and pressed into oil paint that hasn't dried yet? Thick palette-knife impasto is spread underneath, and the crisp little scene stands right on top.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091340055138963955"><img src="./assets/examples/sample-02.jpg" alt="White fountains lead your eye"></a><br><strong>White fountains lead your eye</strong><br>In the Taj Mahal image, tiny white fountains form a row inside the narrow pool, and two rows of slim cypress trees run back towards the building along both sides. Your eye drops into the bright blue-green water first. From there, it follows the diagonal line straight up and stops right on the white dome.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Buildings shorter than a finger"><br><strong>Buildings shorter than a finger</strong><br>In the car window image, a hand reaches out of the window frame and hovers above the road. The hand keeps its close-up size, while the buildings in the distance are shorter than a single finger. That contrast in scale makes the whole row of buildings look small enough to pick up between two fingers.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you write the prompt, decide where to keep fine detail and where to go chunky. Render the main subject in crisp detail using isometric projection, paint the colour block around and beneath it in rough palette-knife impasto, and leave plenty of warm white paper around the edges. That contrast between fine detail on top and thick paint below is what lifts the subject off the page.
+
+Copy this line:
+
+> 3D miniature landscape in isometric projection, finely detailed main subject sitting on a diagonal block of palette-knife impasto oil paint with thick raised edges and cast shadows; bright colours drawn from the original photo, surrounded by large areas of warm white paper.
+
+**When to use it:** Use this on travel photos with architecture, reflections, or something in the foreground blocking the view: a tower, a seaside balcony, or a hand reaching into the sunlight.
+
+**Formerly:** Isometric Impasto Scene<br>**Keywords:** Isometric miniature · Impasto · Real contact · Warm white paper · Bright colour
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 047 prompt.
 
-- **What it looks like:** The subject becomes an isometric 3D miniature with clear volume and structure, set firmly on a block of thick impasto paint. That block becomes water, ground, a road, grass, a shoreline or a strip of light depending on the photo, stretching along the isometric axes; the model stands on it, sinks into it or crosses it, with reflections, ripples or cast shadows. The model itself is crisp and finely made, while the clouds, water and ground around it carry palette-knife marks, built-up paint and relief-like thickness, as if a real model stood in oil paint that has not yet dried. Colours are the photo's brightest, liveliest ones with plenty of clean warm white; a short title and tiny notes follow the isometric direction.
-- **Keywords:** Isometric miniature · Impasto · Real contact · Warm white paper · Bright colour
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
